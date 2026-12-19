@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delicious Bites - My Favourites</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a href="index.html" class="logo">Delicious <span>Bites</span></a>
+<nav>
+<a href="index.html">Home</a>
+<a href="menu.html">Menu</a>
+<a href="favourites.html" class="active">My Favourites</a>
+<a href="generator.html">Meal Generator</a>
+<a href="about.html">About Me</a>
+</nav>
+</header>
+<main>
+<h2>My Favorites</h2>
+<p class="sub">Meals you loved</p>
+<div id="favList" class="grid"></div>
+</main>
+<script src="app.js"></script>
+<script>renderFavourites();</script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/menu", "destination": "/menu.html" },
+    { "source": "/favourites", "destination": "/favourites.html" },
+    { "source": "/generator", "destination": "/generator.html" },
+    { "source": "/about", "destination": "/about.html" }
+  ]
+}

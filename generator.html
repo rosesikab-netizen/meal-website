@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delicious Bites - Meal Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a href="index.html" class="logo">Delicious <span>Bites</span></a>
+<nav>
+<a href="index.html">Home</a>
+<a href="menu.html">Menu</a>
+<a href="favourites.html">My Favourites</a>
+<a href="generator.html" class="active">Meal Generator</a>
+<a href="about.html">About Me</a>
+</nav>
+</header>
+<main>
+<h2>Random Meal Generator</h2>
+<p class="sub">Tap Generate for a surprise meal</p>
+<div id="randomMeal"></div>
+<button class="gen-btn" onclick="loadRandom()">Generate New Meal</button>
+</main>
+<script src="app.js"></script>
+<script>loadRandom();</script>
+</body>
+</html>

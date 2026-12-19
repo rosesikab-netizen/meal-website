@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delicious Bites - Menu</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a href="index.html" class="logo">Delicious <span>Bites</span></a>
+<nav>
+<a href="index.html">Home</a>
+<a href="menu.html" class="active">Menu</a>
+<a href="favourites.html">My Favourites</a>
+<a href="generator.html">Meal Generator</a>
+<a href="about.html">About Me</a>
+</nav>
+</header>
+<main>
+<h2>Menu</h2>
+<p class="sub">Browse by Category</p>
+<div id="categories" class="grid"><p>Loading categories...</p></div>
+<div id="mealsWrap" style="display:none">
+<button class="back" onclick="showCategories()">Back to Menu</button>
+<h2 id="mealsTitle">Meals</h2>
+<div id="mealsList" class="grid"></div>
+</div>
+</main>
+<script src="app.js"></script>
+<script>loadCategories();</script>
+</body>
+</html>
